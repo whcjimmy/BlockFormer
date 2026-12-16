@@ -1,0 +1,6 @@
+# build products, caches, exported weights/inputs
+build/
+data/
+.cache/
+__pycache__/
+*.bin
